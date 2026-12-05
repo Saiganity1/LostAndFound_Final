@@ -1,0 +1,22 @@
+{
+  "name": "community-bulletin-lost-found",
+  "version": "1.0.0",
+  "description": "Formal Community Bulletin Board & Lost and Found portal for Barangay, Campus, and Condominium communities, architected for Azure App Service, Cosmos DB, Blob Storage, and Microsoft Entra External ID.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.3.0",
+    "@azure/msal-node": "^2.16.0",
+    "@azure/storage-blob": "^12.26.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
+  }
+}

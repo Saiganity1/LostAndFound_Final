@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Lost Keyring with Blue RFID Tag">
+  <rect width="800" height="500" fill="#eef2f6"/>
+  <rect x="40" y="40" width="720" height="420" rx="10" fill="#ffffff" stroke="#d9e2ec" stroke-width="2"/>
+  <g transform="translate(260, 120)">
+    <circle cx="105" cy="95" r="46" fill="none" stroke="#64748b" stroke-width="12"/>
+    <circle cx="105" cy="95" r="46" fill="none" stroke="#cbd5e1" stroke-width="4"/>
+    <rect x="135" y="82" width="120" height="22" rx="6" fill="#94a3b8"/>
+    <rect x="215" y="104" width="12" height="20" rx="2" fill="#94a3b8"/>
+    <rect x="236" y="104" width="12" height="14" rx="2" fill="#94a3b8"/>
+    <rect x="20" y="128" width="84" height="118" rx="14" fill="#1e3a8a" stroke="#1e40af" stroke-width="3"/>
+    <circle cx="62" cy="148" r="7" fill="#eef2f6"/>
+    <circle cx="62" cy="195" r="20" fill="none" stroke="#93c5fd" stroke-width="3"/>
+    <path d="M52 195a10 10 0 0 1 20 0" fill="none" stroke="#93c5fd" stroke-width="3"/>
+  </g>
+  <text x="400" y="408" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#102a43">Silver Carabiner Keyring &amp; Navy RFID Access Fob</text>
+  <text x="400" y="436" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#627d98">Lost near Main Library Steps · East Courtyard</text>
+</svg>
